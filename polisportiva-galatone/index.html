@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Polisportiva Galatone — bozza dimostrativa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&family=Anton&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#C8102E;--p2:#6EC6F0;--acc:#F7C600;--fondo:#FFFFFF;--testo:#1A1A1A;--scuro:#1A1A1A;--chiaro:#FFFFFF}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Roboto",sans-serif;color:var(--testo);background:var(--fondo);line-height:1.6;font-size:18px}
+h1,h2,h3{font-family:"Oswald",sans-serif;line-height:1.12}a{color:inherit}
+.bozza{background:#111111;color:#F7F7EF;font-family:"Montserrat",sans-serif;font-size:13px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:10px 16px;border-bottom:4px solid #FF6B00;text-align:center}
+.bozza .marchio{font-family:"Anton",sans-serif;font-size:17px;letter-spacing:.08em;color:#FF6B00;text-decoration:none}
+.bozza .sep{width:1px;height:18px;background:#EBEBEB;opacity:.4}.bozza b{font-weight:700}
+@media(max-width:640px){.bozza .sep{display:none}}
+nav{position:sticky;top:0;z-index:10;background:var(--scuro);display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;gap:20px}
+nav .logo{font-family:"Oswald",sans-serif;font-weight:700;color:var(--chiaro);font-size:21px;text-decoration:none;display:flex;align-items:center;gap:10px}
+nav .logo img{height:38px;width:auto}
+nav ul{display:flex;gap:24px;list-style:none}nav ul a{color:var(--chiaro);opacity:.85;text-decoration:none;font-size:15px}
+nav ul a:hover{opacity:1;color:var(--acc)}@media(max-width:820px){nav ul{display:none}}
+.hero{position:relative;min-height:78vh;display:grid;align-items:center;padding:80px 6vw;color:var(--chiaro);background:linear-gradient(115deg,#1A1A1A 0%,#1A1A1A 38%,#C8102E 38%,#C8102E 70%,#6EC6F0 70%);overflow:hidden}
+.hero .in{position:relative;z-index:1;max-width:820px}
+.hero .occhiello{color:var(--acc)}
+.hero h1{font-size:clamp(44px,7.5vw,92px);font-weight:700;margin:14px 0 18px}
+.hero p{font-size:clamp(19px,2.4vw,24px);max-width:640px;opacity:.95}
+.bottoni{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:2px;text-decoration:none;font-weight:700;font-size:16px}
+.btn.pieno{background:var(--acc);color:#1A1A1A;margin-top:28px}.hero .btn.pieno{margin-top:0}
+.btn.vuoto{border:2px solid var(--chiaro);color:var(--chiaro)}
+.fatti{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--p);}
+.fatti div{background:var(--p);color:var(--chiaro);padding:26px 6vw 26px 28px}
+.fatti b{display:block;font-family:"Oswald",sans-serif;font-size:28px;color:var(--chiaro)}.fatti span{font-size:15px;opacity:.85}
+.sez{padding:92px 6vw}.sez.alt{background:var(--scuro);color:var(--chiaro)}.wrap{max-width:1140px;margin:0 auto}
+.occhiello{text-transform:uppercase;letter-spacing:.22em;font-size:13px;font-weight:700;color:var(--p)}
+.sez.alt .occhiello{color:var(--acc)}
+h2{font-size:clamp(32px,4.6vw,50px);margin:10px 0 22px;max-width:820px}
+.intro{max-width:720px;margin-bottom:34px;font-size:19px;opacity:.9}
+.due{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}.due p{margin-bottom:16px;max-width:62ch}
+@media(max-width:860px){.due{grid-template-columns:1fr}}
+.box{background:var(--p);color:var(--chiaro);padding:34px;border-radius:2px}.box-t{font-family:"Oswald",sans-serif;font-size:24px;margin-bottom:14px}
+.box p{border-top:1px solid rgba(255,255,255,.25);padding:10px 0;font-size:16px}
+.schede{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.scheda{background:#F4F9FC;padding:30px 26px;border-radius:2px;border-top:5px solid var(--acc)}
+.sez.alt .scheda{background:rgba(255,255,255,.06)}
+.scheda .tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--p);font-weight:700}
+.sez.alt .scheda .tag{color:var(--acc)}
+.scheda h3{font-size:23px;margin:10px 0 10px}.scheda p{font-size:16px;opacity:.88}
+.righe{list-style:none;max-width:900px}.righe li{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid rgba(128,128,128,.3)}
+.r1{font-family:"Oswald",sans-serif;font-size:20px;color:var(--p)}.sez.alt .r1{color:var(--acc)}.r2{font-weight:700}.r3{opacity:.8;font-size:16px}
+@media(max-width:600px){.righe li{grid-template-columns:1fr;gap:4px}}
+.contatti{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.contatti h3{font-size:19px;color:var(--p);margin-bottom:6px}.sez.alt .contatti h3{color:var(--acc)}
+.todo,.seg{border:2px dashed #FF6B00;background:rgba(255,107,0,.07);padding:14px 18px;margin-top:24px;font-size:15px;display:block;color:inherit}
+.seg{margin-top:0;padding:6px 10px;display:inline-block}
+.nota{font-size:14px;opacity:.75;margin-top:28px;max-width:760px}
+footer{background:#111111;color:#bdb6ad;padding:36px 6vw;font-size:14px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#F7F7EF}
+</style>
+</head>
+<body>
+<div class="bozza">
+  <a class="marchio" href="https://alessandropiccione.net" target="_blank" rel="noopener">IOSONOPICI</a>
+  <span class="sep"></span>
+  <span><b>Bozza dimostrativa</b> per Polisportiva Galatone · non è il sito ufficiale · testi e dati da verificare insieme</span>
+</div>
+<nav><a href="#" class="logo">Polisportiva Galatone</a><ul><li><a href="#attivita">Attività</a></li><li><a href="#camp">XMas Camp</a></li><li><a href="#partite">Partite</a></li><li><a href="#contatti">Contatti</a></li></ul></nav>
+<header class="hero"><div class="in">
+  <div class="occhiello">Società sportiva dilettantistica · Galatone</div>
+  <h1>Giallo, rosso e celeste. Da sempre.</h1>
+  <p>Prima squadra, settore giovanile, padel e camp: tutta la Polisportiva in un posto solo.</p>
+  <div class="bottoni"><a class="btn pieno" href="#camp">Iscriviti all&#x27;XMas Camp</a>
+  <a class="btn vuoto" href="#attivita">Le attività</a></div>
+</div></header>
+<div class="fatti"><div><b>1ª categoria</b><span>prima squadra</span></div><div><b>Settore giovanile</b><span>scuola calcio</span></div><div><b>Padel</b><span>2 campi</span></div></div>
+<section id="attivita" class="sez"><div class="wrap">
+<div class="occhiello">Le attività</div><h2>Una polisportiva, tante squadre</h2>
+<div class="schede">
+<article class="scheda"><div class="tag">Calcio</div><h3>Prima squadra</h3><p>Campionato di 1ª categoria allo stadio comunale. Calendario e risultati sempre aggiornati.</p></article>
+<article class="scheda"><div class="tag">Giovani</div><h3>Settore giovanile</h3><p>Scuola calcio e squadre giovanili: età, orari, allenatori.</p></article>
+<article class="scheda"><div class="tag">Padel</div><h3>Campi da padel</h3><p>Due campi in via Cosimo Settimo. ✎ Orari e prenotazioni.</p></article>
+<article class="scheda"><div class="tag">Novità</div><h3>XMas Camp</h3><p>Il primo camp di Natale della Polisportiva.</p></article>
+</div>
+</div></section>
+<section id="camp" class="sez alt"><div class="wrap">
+<div class="occhiello">Natale 2026</div><h2>Il primo XMas Camp</h2>
+<div class="due"><div><p>Una pagina fissa per il camp: programma, età, date, costo e modulo di iscrizione. Il link si manda ai genitori e si mette in bio su Instagram.</p><div class="todo">✎ Da completare con la società: date, età, costo, modulo.</div></div>
+<aside class="box"><div class="box-t">In breve</div><p>Date: ✎</p><p>Età: ✎</p><p>Dove: ✎</p><p>Iscrizioni: ✎</p></aside>
+</div>
+</div></section>
+<section id="partite" class="sez"><div class="wrap">
+<div class="occhiello">Calendario</div><h2>Prossime partite</h2>
+<ul class="righe">
+<li><div class="r1">✎ Data</div><div><div class="r2">Polisportiva Galatone – ✎</div><div class="r3">1ª categoria · stadio comunale</div></div></li>
+<li><div class="r1">✎ Data</div><div><div class="r2">✎ – Polisportiva Galatone</div><div class="r3">Trasferta</div></div></li>
+</ul>
+</div></section>
+<section id="contatti" class="sez"><div class="wrap">
+<div class="occhiello">Contatti</div><h2>Vieni al campo</h2>
+<div class="contatti">
+<div><h3>Sede</h3><p>Via Vincenzo Zizzari<br>73044 Galatone (LE)</p></div>
+<div><h3>Padel</h3><p>Via Cosimo Settimo, 1</p></div>
+<div><h3>Instagram</h3><p>@polisportiva_galatone</p></div>
+<div><h3>Telefono</h3><p><span class="seg">✎ Da inserire</span></p></div>
+</div>
+<a class="btn pieno" href="#">Scrivici</a>
+</div></section>
+<footer><div><b>Polisportiva Galatone</b> · Società sportiva dilettantistica · Galatone (LE)</div><div>Bozza dimostrativa realizzata da IoSonoPici · alessandropiccione.net</div></footer>
+
+</body>
+</html>

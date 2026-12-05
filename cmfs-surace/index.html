@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Centro di Medicina e Fisioterapia Surace — bozza dimostrativa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500;700&family=Open+Sans:wght@400;600&family=Anton&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#0BA5A5;--p2:#37589B;--acc:#0BA5A5;--fondo:#FFFFFF;--testo:#222222;--scuro:#1E3466;--chiaro:#FFFFFF}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Open Sans",sans-serif;color:var(--testo);background:var(--fondo);line-height:1.6;font-size:18px}
+h1,h2,h3{font-family:"Roboto",sans-serif;line-height:1.12}a{color:inherit}
+.bozza{background:#111111;color:#F7F7EF;font-family:"Montserrat",sans-serif;font-size:13px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:10px 16px;border-bottom:4px solid #FF6B00;text-align:center}
+.bozza .marchio{font-family:"Anton",sans-serif;font-size:17px;letter-spacing:.08em;color:#FF6B00;text-decoration:none}
+.bozza .sep{width:1px;height:18px;background:#EBEBEB;opacity:.4}.bozza b{font-weight:700}
+@media(max-width:640px){.bozza .sep{display:none}}
+nav{position:sticky;top:0;z-index:10;background:var(--scuro);display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;gap:20px}
+nav .logo{font-family:"Roboto",sans-serif;font-weight:700;color:var(--chiaro);font-size:21px;text-decoration:none;display:flex;align-items:center;gap:10px}
+nav .logo img{height:38px;width:auto}
+nav ul{display:flex;gap:24px;list-style:none}nav ul a{color:var(--chiaro);opacity:.85;text-decoration:none;font-size:15px}
+nav ul a:hover{opacity:1;color:var(--acc)}@media(max-width:820px){nav ul{display:none}}
+.hero{position:relative;min-height:78vh;display:grid;align-items:center;padding:80px 6vw;color:var(--chiaro);background:linear-gradient(125deg,#1E3466 0%,#37589B 50%,#0BA5A5 100%);overflow:hidden}
+.hero .in{position:relative;z-index:1;max-width:820px}
+.hero .occhiello{color:var(--acc)}
+.hero h1{font-size:clamp(44px,7.5vw,92px);font-weight:700;margin:14px 0 18px}
+.hero p{font-size:clamp(19px,2.4vw,24px);max-width:640px;opacity:.95}
+.bottoni{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:4px;text-decoration:none;font-weight:700;font-size:16px}
+.btn.pieno{background:var(--acc);color:#FFFFFF;margin-top:28px}.hero .btn.pieno{margin-top:0}
+.btn.vuoto{border:2px solid var(--chiaro);color:var(--chiaro)}
+.fatti{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--p);}
+.fatti div{background:var(--p);color:var(--chiaro);padding:26px 6vw 26px 28px}
+.fatti b{display:block;font-family:"Roboto",sans-serif;font-size:28px;color:var(--chiaro)}.fatti span{font-size:15px;opacity:.85}
+.sez{padding:92px 6vw}.sez.alt{background:var(--scuro);color:var(--chiaro)}.wrap{max-width:1140px;margin:0 auto}
+.occhiello{text-transform:uppercase;letter-spacing:.22em;font-size:13px;font-weight:700;color:var(--p)}
+.sez.alt .occhiello{color:var(--acc)}
+h2{font-size:clamp(32px,4.6vw,50px);margin:10px 0 22px;max-width:820px}
+.intro{max-width:720px;margin-bottom:34px;font-size:19px;opacity:.9}
+.due{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}.due p{margin-bottom:16px;max-width:62ch}
+@media(max-width:860px){.due{grid-template-columns:1fr}}
+.box{background:var(--p);color:var(--chiaro);padding:34px;border-radius:4px}.box-t{font-family:"Roboto",sans-serif;font-size:24px;margin-bottom:14px}
+.box p{border-top:1px solid rgba(255,255,255,.25);padding:10px 0;font-size:16px}
+.schede{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.scheda{background:#F1F8F8;padding:30px 26px;border-radius:4px;border-top:5px solid var(--acc)}
+.sez.alt .scheda{background:rgba(255,255,255,.06)}
+.scheda .tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--p);font-weight:700}
+.sez.alt .scheda .tag{color:var(--acc)}
+.scheda h3{font-size:23px;margin:10px 0 10px}.scheda p{font-size:16px;opacity:.88}
+.righe{list-style:none;max-width:900px}.righe li{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid rgba(128,128,128,.3)}
+.r1{font-family:"Roboto",sans-serif;font-size:20px;color:var(--p)}.sez.alt .r1{color:var(--acc)}.r2{font-weight:700}.r3{opacity:.8;font-size:16px}
+@media(max-width:600px){.righe li{grid-template-columns:1fr;gap:4px}}
+.contatti{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.contatti h3{font-size:19px;color:var(--p);margin-bottom:6px}.sez.alt .contatti h3{color:var(--acc)}
+.todo,.seg{border:2px dashed #FF6B00;background:rgba(255,107,0,.07);padding:14px 18px;margin-top:24px;font-size:15px;display:block;color:inherit}
+.seg{margin-top:0;padding:6px 10px;display:inline-block}
+.nota{font-size:14px;opacity:.75;margin-top:28px;max-width:760px}
+footer{background:#111111;color:#bdb6ad;padding:36px 6vw;font-size:14px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#F7F7EF}
+</style>
+</head>
+<body>
+<div class="bozza">
+  <a class="marchio" href="https://alessandropiccione.net" target="_blank" rel="noopener">IOSONOPICI</a>
+  <span class="sep"></span>
+  <span><b>Bozza dimostrativa</b> per Centro di Medicina e Fisioterapia Surace · non è il sito ufficiale · testi e dati da verificare insieme</span>
+</div>
+<nav><a href="#" class="logo">CMFS · Surace</a><ul><li><a href="#sedi">Sedi</a></li><li><a href="#percorsi">Percorsi</a></li><li><a href="#centro">Chi siamo</a></li><li><a href="#contatti">Prenota</a></li></ul></nav>
+<header class="hero"><div class="in">
+  <div class="occhiello">Medicina fisica e riabilitazione · da oltre 30 anni</div>
+  <h1>Quattro sedi in Salento, un solo percorso di cura</h1>
+  <p>Visite specialistiche, fisioterapia e riabilitazione a Lecce, Maglie, Galatina e Nardò. Accreditati con il Servizio Sanitario Nazionale.</p>
+  <div class="bottoni"><a class="btn pieno" href="#sedi">Trova la sede più vicina</a>
+  <a class="btn vuoto" href="#percorsi">I percorsi</a></div>
+</div></header>
+<div class="fatti"><div><b>30+ anni</b><span>di riabilitazione</span></div><div><b>4 sedi</b><span>Lecce · Maglie · Galatina · Nardò</span></div><div><b>SSN</b><span>struttura accreditata</span></div></div>
+<section id="sedi" class="sez"><div class="wrap">
+<div class="occhiello">Le sedi</div><h2>Scegli la sede più vicina a te</h2>
+<p class="intro">Ogni sede ha la sua pagina: indirizzo, orari, telefono, servizi disponibili e mappa.</p>
+<div class="schede">
+<article class="scheda"><div class="tag">Sede</div><h3>Maglie</h3><p>Corso Camillo Benso Conte di Cavour, 36</p></article>
+<article class="scheda"><div class="tag">Sede</div><h3>Lecce</h3><p>✎ Indirizzo e orari da inserire</p></article>
+<article class="scheda"><div class="tag">Sede</div><h3>Galatina</h3><p>✎ Indirizzo e orari da inserire</p></article>
+<article class="scheda"><div class="tag">Sede</div><h3>Nardò</h3><p>✎ Indirizzo e orari da inserire</p></article>
+</div>
+</div></section>
+<section id="percorsi" class="sez alt"><div class="wrap">
+<div class="occhiello">Percorsi di cura</div><h2>Dal problema al percorso, non dalla macchina</h2>
+<p class="intro">Il paziente cerca &quot;mal di schiena&quot;, non &quot;diadinamica&quot;. I servizi si raccolgono per bisogno.</p>
+<div class="schede">
+<article class="scheda"><div class="tag">Visite</div><h3>Visite specialistiche</h3><p>Fisiatria, ortopedia, neurologia, dermatologia.</p></article>
+<article class="scheda"><div class="tag">Mani esperte</div><h3>Terapie manuali</h3><p>Manipolazioni, kinesiotaping, massoterapia, linfodrenaggio Vodder.</p></article>
+<article class="scheda"><div class="tag">Recupero</div><h3>Riabilitazione</h3><p>Chinesiterapia, Mézières, McKenzie, Kabat, Bobath, pelvica, cardiorespiratoria, idrokinesi, ATM.</p></article>
+<article class="scheda"><div class="tag">Strumenti</div><h3>Terapie strumentali</h3><p>Tecar, onde d&#x27;urto, laser, magnetoterapia, ultrasuoni e altre.</p></article>
+<article class="scheda"><div class="tag">Ossa</div><h3>Echos per l&#x27;osteoporosi</h3><p>Esame ecografico della densità ossea con tecnologia REMS, senza raggi X.</p></article>
+</div>
+</div></section>
+<section id="centro" class="sez"><div class="wrap">
+<div class="occhiello">Il centro</div><h2>Polo medico e polo didattico</h2>
+<div class="due"><div><p>Il centro opera nella medicina fisica e riabilitativa da oltre trent&#x27;anni, oggi accreditato con il Servizio Sanitario Nazionale.</p><p>Accanto alla cura c&#x27;è la formazione: il polo didattico merita una sezione con i suoi corsi.</p><div class="todo">✎ Da completare: testo specifico del polo didattico, corsi attivi, équipe con foto.</div></div>
+</div>
+</div></section>
+<section id="contatti" class="sez"><div class="wrap">
+<div class="occhiello">Info e prenotazioni</div><h2>Prenota nella sede che preferisci</h2>
+<div class="contatti">
+<div><h3>Maglie</h3><p>Corso Cavour, 36<br>73024 Maglie (LE)</p></div>
+<div><h3>Telefono</h3><p><span class="seg">✎ Da inserire per ogni sede</span></p></div>
+<div><h3>Convenzione</h3><p>Accreditati SSN</p></div>
+<div><h3>Orari</h3><p><span class="seg">✎ Da inserire</span></p></div>
+</div>
+<a class="btn pieno" href="#">Prenota una visita</a>
+</div></section>
+<footer><div><b>Centro di Medicina e Fisioterapia Surace</b> · Medicina fisica e riabilitazione · Lecce · Maglie · Galatina · Nardò</div><div>Bozza dimostrativa realizzata da IoSonoPici · alessandropiccione.net</div></footer>
+<div style="background:#111;padding:0 6vw 24px"><p class="nota">Informazioni sanitarie da completare con il centro: direttore sanitario, autorizzazione e accreditamento. I contenuti del sito sono solo informativi, come prevedono le regole sulla comunicazione sanitaria.</p></div>
+</body>
+</html>
