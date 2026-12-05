@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Alitzai · Teatro dialettale da Alliste — bozza dimostrativa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --velluto:#7a1020; --velluto-scuro:#4a0812; --notte:#160c0d;
+    --oro:#d9a441; --carta:#f6efe2; --inchiostro:#231a17; --grigio:#8a7f76;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--inchiostro);background:var(--carta);line-height:1.6;font-size:18px}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.1}
+  a{color:inherit}
+
+  .bozza{background:var(--oro);color:var(--notte);font-size:14px;text-align:center;padding:8px 16px;font-weight:600}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(22,12,13,.94);backdrop-filter:blur(6px);display:flex;justify-content:space-between;align-items:center;padding:14px 6vw}
+  nav .logo{font-family:"Playfair Display",serif;font-weight:800;color:var(--oro);font-size:22px;letter-spacing:.06em;text-decoration:none}
+  nav ul{display:flex;gap:26px;list-style:none}
+  nav ul a{color:var(--carta);text-decoration:none;font-size:15px;letter-spacing:.04em}
+  nav ul a:hover{color:var(--oro)}
+  @media(max-width:720px){nav ul{display:none}}
+
+  .sipario{position:relative;min-height:88vh;display:grid;place-items:center;text-align:center;color:var(--carta);overflow:hidden;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(217,164,65,.28), transparent 55%),
+      repeating-linear-gradient(90deg, var(--velluto) 0 38px, var(--velluto-scuro) 38px 46px, var(--velluto) 46px 84px);
+  }
+  .sipario::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,12,13,.15),rgba(22,12,13,.85))}
+  .sipario .contenuto{position:relative;z-index:1;padding:0 6vw;max-width:900px}
+  .occhiello{color:var(--oro);text-transform:uppercase;letter-spacing:.3em;font-size:14px;font-weight:600}
+  .sipario h1{font-size:clamp(64px,13vw,150px);font-weight:800;margin:14px 0 6px;letter-spacing:.02em}
+  .sipario p.sotto{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(20px,3vw,28px);opacity:.92}
+  .bottoni{margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 28px;border-radius:2px;text-decoration:none;font-weight:600;letter-spacing:.04em}
+  .btn.oro{background:var(--oro);color:var(--notte)}
+  .btn.vuoto{border:1px solid var(--oro);color:var(--oro)}
+
+  section{padding:96px 6vw}
+  .intestazione{max-width:760px;margin-bottom:48px}
+  .intestazione .occhiello{color:var(--velluto)}
+  .intestazione h2{font-size:clamp(36px,5vw,56px);margin-top:10px}
+
+  .chi{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+  .chi p{margin-bottom:18px;max-width:60ch}
+  .citazione{background:var(--notte);color:var(--carta);padding:44px;font-family:"Playfair Display",serif;font-style:italic;font-size:26px;line-height:1.35;border-left:6px solid var(--oro)}
+  .citazione small{display:block;margin-top:18px;font-family:"Source Sans 3",sans-serif;font-style:normal;font-size:14px;color:var(--oro);letter-spacing:.1em;text-transform:uppercase}
+  @media(max-width:860px){.chi{grid-template-columns:1fr}}
+
+  .repertorio{background:var(--notte);color:var(--carta)}
+  .repertorio .intestazione .occhiello{color:var(--oro)}
+  .locandine{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .locandina{background:linear-gradient(160deg,var(--velluto),var(--velluto-scuro));padding:34px 26px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(217,164,65,.35)}
+  .locandina .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--oro)}
+  .locandina h3{font-size:30px;margin:16px 0}
+  .locandina p{font-size:16px;opacity:.85}
+  .locandina .dove{margin-top:18px;font-size:14px;color:var(--oro)}
+
+  .date{list-style:none;max-width:860px}
+  .date li{display:grid;grid-template-columns:120px 1fr auto;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid #d8ccb8}
+  .date .giorno{font-family:"Playfair Display",serif;font-size:30px;color:var(--velluto);line-height:1}
+  .date .giorno span{display:block;font-family:"Source Sans 3",sans-serif;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--grigio);margin-top:6px}
+  .date .titolo{font-weight:600}
+  .date .luogo{color:var(--grigio);font-size:16px}
+  .date .stato{font-size:13px;padding:6px 12px;border:1px solid var(--grigio);color:var(--grigio);white-space:nowrap}
+  .date li.prossima .stato{border-color:var(--velluto);color:var(--velluto)}
+  .da-completare{border:2px dashed var(--oro);background:rgba(217,164,65,.08);padding:18px 22px;margin-top:28px;max-width:860px;font-size:16px}
+  @media(max-width:640px){.date li{grid-template-columns:90px 1fr}.date .stato{grid-column:2}}
+
+  .organizzatori{background:var(--velluto);color:var(--carta);display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .organizzatori .intestazione .occhiello{color:var(--oro)}
+  .organizzatori ul{list-style:none}
+  .organizzatori li{padding:14px 0;border-bottom:1px solid rgba(246,239,226,.25);display:flex;gap:14px}
+  .organizzatori li::before{content:"✦";color:var(--oro)}
+  @media(max-width:860px){.organizzatori{grid-template-columns:1fr}}
+
+  .contatti{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;max-width:960px}
+  .contatti div h3{font-size:20px;color:var(--velluto);margin-bottom:8px}
+
+  footer{background:var(--notte);color:#b8aba0;padding:40px 6vw;font-size:14px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer strong{color:var(--oro)}
+</style>
+</head>
+<body>
+
+<div class="bozza">Bozza dimostrativa preparata da IoSonoPici per l'Associazione Teatrale Alitzai · non è il sito ufficiale · testi e date da verificare con la compagnia</div>
+
+<nav>
+  <a href="#" class="logo">ALITZAI</a>
+  <ul>
+    <li><a href="#chi">La compagnia</a></li>
+    <li><a href="#repertorio">Repertorio</a></li>
+    <li><a href="#date">Date</a></li>
+    <li><a href="#organizzatori">Per gli organizzatori</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+  </ul>
+</nav>
+
+<header class="sipario">
+  <div class="contenuto">
+    <div class="occhiello">Associazione Teatrale · Alliste (Lecce)</div>
+    <h1>Alitzai</h1>
+    <p class="sotto">Commedie in dialetto salentino, da una piazza all'altra.</p>
+    <div class="bottoni">
+      <a class="btn oro" href="#date">Prossimi spettacoli</a>
+      <a class="btn vuoto" href="#organizzatori">Portaci nel tuo paese</a>
+    </div>
+  </div>
+</header>
+
+<section id="chi">
+  <div class="intestazione">
+    <div class="occhiello">La compagnia</div>
+    <h2>Teatro di casa nostra, fatto per ridere insieme</h2>
+  </div>
+  <div class="chi">
+    <div>
+      <p>Alitzai è un'associazione teatrale di Alliste. Porta in scena commedie in dialetto salentino, con la regia di Claudio Napoli, nei teatri e nelle piazze di tutta la provincia e oltre: da Casarano a Calimera, dall'Antoniano di Lecce fino a Taranto e Latiano.</p>
+      <p>Equivoci, famiglie sopra le righe, personaggi che sembrano usciti dalla porta accanto. Il dialetto è la lingua del palco perché è la lingua di chi viene a vederci.</p>
+      <div class="da-completare">✎ Da completare con la compagnia: anno di nascita, quanti attori, la storia del nome "Alitzai", due o tre foto di scena.</div>
+    </div>
+    <div class="citazione">
+      «Una famiglia come tante… o forse no?»
+      <small>Da «A famija difettosa», stagione 2026</small>
+    </div>
+  </div>
+</section>
+
+<section id="repertorio" class="repertorio">
+  <div class="intestazione">
+    <div class="occhiello">Repertorio</div>
+    <h2>Le commedie</h2>
+  </div>
+  <div class="locandine">
+    <article class="locandina">
+      <div><div class="tag">In tour · 2026</div><h3>A famija difettosa</h3>
+      <p>Commedia brillante di Calogero e Rosanna Maurici. Una famiglia come tante, tra equivoci e situazioni esilaranti.</p></div>
+      <div class="dove">Casarano · Taranto</div>
+    </article>
+    <article class="locandina">
+      <div><div class="tag">Repertorio</div><h3>Na festa funebre</h3>
+      <p>✎ Trama in due righe da chiedere alla compagnia.</p></div>
+      <div class="dove">Latiano · Rassegna Vincenzo Alfieri</div>
+    </article>
+    <article class="locandina">
+      <div><div class="tag">Repertorio</div><h3>Tre cori e… do, capanne</h3>
+      <p>✎ Trama in due righe da chiedere alla compagnia.</p></div>
+      <div class="dove">Lecce · Antoniano</div>
+    </article>
+    <article class="locandina">
+      <div><div class="tag">Repertorio</div><h3>Sulu lu pane</h3>
+      <p>✎ Trama in due righe da chiedere alla compagnia.</p></div>
+      <div class="dove">Calimera</div>
+    </article>
+  </div>
+</section>
+
+<section id="date">
+  <div class="intestazione">
+    <div class="occhiello">Calendario</div>
+    <h2>Dove ci vedete</h2>
+  </div>
+  <ul class="date">
+    <li class="prossima">
+      <div class="giorno">—<span>2027</span></div>
+      <div><div class="titolo">Prossime date del tour</div><div class="luogo">In arrivo: da aggiornare con la compagnia</div></div>
+      <div class="stato">Presto</div>
+    </li>
+    <li>
+      <div class="giorno">11<span>Ott 2026</span></div>
+      <div><div class="titolo">A famija difettosa</div><div class="luogo">Auditorium S. Pio X · Taranto</div></div>
+      <div class="stato">Andato in scena</div>
+    </li>
+    <li>
+      <div class="giorno">30<span>Ago 2026</span></div>
+      <div><div class="titolo">A famija difettosa</div><div class="luogo">Teatro sotto le stelle · Casarano</div></div>
+      <div class="stato">Andato in scena</div>
+    </li>
+  </ul>
+  <div class="da-completare">✎ Qui il calendario si aggiorna in un minuto: data, titolo, luogo, prezzo del biglietto e un pulsante per prenotare su WhatsApp.</div>
+</section>
+
+<section id="organizzatori" class="organizzatori">
+  <div>
+    <div class="intestazione">
+      <div class="occhiello">Per comuni, parrocchie e rassegne</div>
+      <h2>Portate Alitzai nel vostro paese</h2>
+    </div>
+    <p>Organizzate una rassegna, una festa patronale o una serata in piazza? Scriveteci: vi mandiamo il repertorio, le schede tecniche e le date libere.</p>
+    <div class="bottoni" style="justify-content:flex-start">
+      <a class="btn oro" href="#contatti">Chiedi le date libere</a>
+    </div>
+  </div>
+  <ul>
+    <li>Commedie dialettali per tutta la famiglia</li>
+    <li>Spettacoli per teatri, auditorium e piazze</li>
+    <li>Scheda tecnica e locandine pronte da scaricare</li>
+    <li>Esperienza in rassegne in tutta la provincia di Lecce e oltre</li>
+  </ul>
+</section>
+
+<section id="contatti">
+  <div class="intestazione">
+    <div class="occhiello">Contatti</div>
+    <h2>Scriveteci</h2>
+  </div>
+  <div class="contatti">
+    <div><h3>Sede</h3><p>Via Vignali<br>73040 Alliste (LE)</p></div>
+    <div><h3>Regia</h3><p>Claudio Napoli</p></div>
+    <div><h3>Social</h3><p><a href="https://www.facebook.com/groups/120967821251732/" target="_blank" rel="noopener">Gruppo Facebook</a></p></div>
+    <div><h3>Telefono e WhatsApp</h3><p>✎ Da inserire</p></div>
+  </div>
+</section>
+
+<footer>
+  <div><strong>ALITZAI</strong> · Associazione Teatrale · Alliste</div>
+  <div>Bozza dimostrativa realizzata da IoSonoPici · alessandropiccione.net</div>
+</footer>
+
+</body>
+</html>
